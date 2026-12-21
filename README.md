@@ -1,35 +1,15 @@
-## 👾I'm NadhiraBaadi  
+# 👾 Hey, I'm NadhiraBaadi!
 
- Reverse Engineering     
- Sharing the process, the tools, and the lessons learned  
+A Cybersecurity Engineer in the making.
 
+> If you're in the right place to create, do your best.  
+> If you're in the wrong place, do your best anyway.  
+> At the end of the day, the story is about you, not the place.
 
-###  What I Do  
-  Reverse engineer binaries & keep detailed notes  
-  Analyze malware behavior (educational & lab-safe)   
-  
+### My Projects
 
+Take a look around!
 
-### Arsenal (so far)  
-![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white)  
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)  
-![Assembly](https://img.shields.io/badge/-Assembly-6E4C13?logo=gnuemacs&logoColor=white)  
-![GDB](https://img.shields.io/badge/-GDB-800000?logo=gnu&logoColor=white)  
-![Ghidra](https://img.shields.io/badge/-Ghidra-FCC624?logo=data:image/svg+xml;base64,...)  
-![Radare2](https://img.shields.io/badge/-Radare2-9400D3?logo=radar&logoColor=white)  
-
-###  Currently Learning  
--  Binary exploitation basics (stack/heap/ROP)  
--  PE & ELF internals (headers, sections, loaders)  
--  Malware unpacking & deobfuscation (safe labs only)  
--  Advanced tooling (pwntools, angr, symbolic execution)  
-
-
-###  Projects (incoming)  
-**RE-Notes** → Reverse engineering notes + architecture concepts  
- **Crackme-Writeups** → Walkthroughs of challenges  
- **Malware-Lab** → Documented analysis of safe samples  
- **RE-Tools** → Scripts & helpers for automation  
 
 
 ### 📊 GitHub Stats  
